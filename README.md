@@ -222,11 +222,11 @@ Browser (Element) → Burp Suite Proxy (127.0.0.1:8080) → Synapse Server
 
 ### Why the Server Cannot Read Messages
 
-1. **Private keys never leave the device** — The server only stores public keys
-2. **Message encryption happens client-side** — Before data is sent over the network
-3. **Session keys are derived locally** — Using Diffie-Hellman between clients directly
-4. **The Megolm session key is shared via Olm** — Encrypted to each recipient's public key, so only they can decrypt it
-5. **Forward Secrecy** — Each session uses new ephemeral keys; past messages stay secure even if a key is compromised
+1. **Private keys never leave the device**  The server only stores public keys
+2. **Message encryption happens client-side**  Before data is sent over the network
+3. **Session keys are derived locally**  Using Diffie-Hellman between clients directly
+4. **The Megolm session key is shared via Olm**  Encrypted to each recipient's public key, so only they can decrypt it
+5. **Forward Secrecy**  Each session uses new ephemeral keys; past messages stay secure even if a key is compromised
 
 ### Encryption Flow Summary
 
